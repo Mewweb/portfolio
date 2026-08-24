@@ -12,10 +12,10 @@
             "Selenium",
             "VueJS"
         ],
-        "objectiveDescription": "Lors d'un entretien, il m'a été demandé de réaliser ce projet en moins d'une semaine avec des technologies que je ne connaissais pas. L'objectif était de récupérer les informations de tous les avocats du Barreau de Lyon afin de les intégrer dans une application CRUD.",
+        "objectiveDescription": "Lors d’un entretien, il m’a été demandé de réaliser ce projet en moins d’une semaine, en utilisant des technologies que je ne maîtrisais pas encore. L’objectif était de récupérer les informations relatives à l’ensemble des avocats du Barreau de Lyon afin de les intégrer dans une application CRUD.",
         "processus": [
             {
-                "titleProcessus": "Scrapping",
+                "titleProcessus": "Scraping",
                 "descriptionProcessus": "J'ai commencé par scraper le site du Barreau de Lyon avec Python et Selenium, puis j'ai enregistré les données dans un fichier JSON avant de les importer dans MongoDB.",
                 "imageProcessus": "/img/project/lyon-lawyer-processus-1.webp",
                 "imageAltProcessus": "Une capture d'écran du fichier python qui permetle scrapping"
