@@ -1,0 +1,130 @@
+[
+    {
+        "id": 1,
+        "title": "Lyon Lawyer Public Data Project",
+        "description": "Application CRUD permettant de gérer les avocats du Barreau de Lyon.",
+        "image": "/img/project/lyon-lawyer-public-data-project.webp",
+        "imageAlt": "Une capture d'écran du site qui liste les différents avocats.",
+        "technologies": [
+            "ElectronJS",
+            "MongoDB",
+            "Python",
+            "Selenium",
+            "VueJS"
+        ],
+        "objectiveDescription": "Lors d'un entretien, il m'a été demandé de réaliser ce projet en moins d'une semaine avec des technologies que je ne connaissais pas. L'objectif était de récupérer les informations de tous les avocats du Barreau de Lyon afin de les intégrer dans une application CRUD.",
+        "processus": [
+            {
+                "titleProcessus": "Scrapping",
+                "descriptionProcessus": "J'ai commencé par scraper le site du Barreau de Lyon avec Python et Selenium, puis j'ai enregistré les données dans un fichier JSON avant de les importer dans MongoDB.",
+                "imageProcessus": "/img/project/lyon-lawyer-processus-1.webp",
+                "imageAltProcessus": "Une capture d'écran du fichier python qui permetle scrapping"
+            },
+            {
+                "titleProcessus": "Développement de l'application",
+                "descriptionProcessus": "Après avoir importé les données dans MongoDB, j'ai développé une application avec ElectronJS. J'ai créé plusieurs gestionnaires pour interagir avec la base de données, puis intégré VueJS pour concevoir l'interface. L'application permet de lister, modifier et supprimer des avocats, ainsi que d'en ajouter de nouveaux. Une page dédiée permet également de consulter les informations détaillées d'un avocat.",
+                "imageProcessus": "/img/project/lyon-lawyer-processus-2.webp",
+                "imageAltProcessus": "Une capture d'écran du fichier qui contient les différents handler de ElctronJS"
+            }
+        ],
+        "github": [
+            {
+                "title":"Code",
+                "link":"https://github.com/Mewweb/Lyon-Lawyers-public-data-project"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Projet Fil-Rouge",
+        "description": "Application web full-stack développée avec Spring Boot et Nuxt, incluant une API sécurisée, une base de données MySQL et une interface complète de gestion des données.",
+        "image": "/img/project/projet-fil-rouge.webp",
+        "technologies": [
+            "Nuxt 4",
+            "Spring Boot",
+            " MySQL",
+            "Nuxt UI",
+            "Spring Security",
+            "Figma",
+            "StarUML"
+        ],
+        "objectiveDescription": "Pour valider ma formation de concepteur développeur d'applications, j'ai réalisé une application avec Spring Boot pour le back-end, MySQL pour la base de données et Nuxt, un framework basé sur Vue.js, pour le front-end. Le projet comprenait également la conception des diagrammes UML, des modèles MCD/MLD et des maquettes.",
+        "processus": [
+            {
+                "titleProcessus": "Diagramme UML et back-end",
+                "descriptionProcessus": "J'ai d'abord conçu les diagrammes de cas d'utilisation, d'activité et de classes afin de définir les fonctionnalités et les entités du projet. J'ai ensuite modélisé la base de données avec les diagrammes MCD et MLD, puis développé l'API avec Spring Boot et Docker. J'ai créé les entités, les modèles et les contrôleurs, ajouté Spring Security et Spring Data JPA, puis mis en place l'authentification par jetons JWT ainsi que des tests unitaires.",
+                "imageProcessus": "/img/project/projet-fil-rouge-processus-1.webp",
+                "imageAltProcessus": "Une capture d'écran du contrôleur des livres du serveur"
+            },
+            {
+                "titleProcessus": "Le maquettage et le front-end",
+                "descriptionProcessus": "Une fois le back-end terminé, j'ai défini l'arborescence du front-end, réalisé le wireframe, puis conçu la maquette afin de donner une identité visuelle au site. J'ai ensuite configuré Nuxt et Docker, intégré Nuxt UI pour les composants et Valibot pour la validation des formulaires. Enfin, j'ai développé les pages et les composants nécessaires, puis connecté l'interface à l'API pour consulter, ajouter, modifier et supprimer les données.",
+                "imageProcessus": "/img/project/projet-fil-rouge-processus-2.webp",
+                "imageAltProcessus": "Une capture d'écran du composant listant les livres de Nuxt"
+            }
+        ],
+        "github":[
+            {
+                "title":"Code back-end",
+                "link":"https://github.com/Mewweb/back-end-file-rouge"
+            },
+            {
+                "title":"Code front-end",
+                "link":"https://github.com/Mewweb/front-end-file-rouge"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Vitalôreflex",
+        "description": "Site vitrine développé pour présenter l'activité de Vitalôreflex, avec un back-office permettant au client de gérer facilement les contenus.",
+        "image": "/img/project/vitaloreflex.webp",
+        "technologies": [
+            "PHP",
+            "MySQL",
+            "JavaScript",
+            "HTML",
+            "Smarty",
+            "CSS"
+        ],
+        "objectiveDescription": "Durant mon alternance chez Wemaj'in, un client souhaitait créer un site vitrine. Après la réalisation de la maquette par le graphiste, j'ai été chargé du développement du site.",
+        "processus": [
+            {
+                "titleProcessus": "Développement du site",
+                "descriptionProcessus": "Wemaj'in a conçu son propre CMS en PHP afin de simplifier certaines tâches. J'ai créé les différents templates nécessaires au projet ou réutilisé et adapté ceux déjà développés pour d'autres sites, sans que ces modifications les affectent. J'ai également développé le back-office afin que le client puisse modifier les contenus du site en tant qu'administrateur.",
+                "imageProcessus": "/img/project/vitaloreflex-processus.webp",
+                "imageAltProcessus": "Une capture d'écran du composant Smarty"
+            }
+        ],
+        "demo": "https://vitaloreflex.fr/"
+    },
+    {
+        "id": 4,
+        "title": "Le Veyron En Scène",
+        "description": "Site vitrine créé pour accompagner la communication d'une troupe de théâtre et présenter ses prochaines représentations.",
+        "image": "/img/project/le-veyron-en-scene.webp",
+        "technologies": [
+            "Nuxt 4",
+            "Spring Boot",
+            " MySQL",
+            "Nuxt UI",
+            "Spring Security",
+            "TailwindCSS"
+        ],
+        "objectiveDescription": "Ma troupe de théâtre a créé plusieurs réseaux sociaux afin d'améliorer la communication autour de ses prochaines représentations. Je leur ai donc proposé de créer un site dédié, avec un serveur développé en Java Spring Boot, une base de données MySQL et une interface front-end conçue avec Nuxt.",
+        "processus": [
+            {
+                "titleProcessus": "Création du serveur",
+                "descriptionProcessus": "J'ai commencé par développer le serveur avec Java Spring Boot et installer les dépendances nécessaires, notamment Spring Security, Spring Data JPA et Lombok. J'ai ensuite créé les entités, les repositories chargés d'effectuer les requêtes entre le serveur et la base de données, les modèles assurant le lien entre ces deux couches, ainsi que les contrôleurs responsables de recevoir les requêtes des utilisateurs et de leur transmettre les réponses appropriées.",
+                "imageProcessus": "/img/project/theatre-processus-1.webp",
+                "imageAltProcessus": "Une capture d'écran de l'entité des représentations."
+            },
+            {
+                "titleProcessus": "Développement de la partie visuelle du site",
+                "descriptionProcessus": "Une fois le serveur terminé, j'ai développé l'interface front-end avec Nuxt, un framework basé sur Vue.js. J'ai intégré les modules Nuxt UI pour disposer de composants prêts à l'emploi, Nuxt Image pour optimiser les images et Nuxt Security pour renforcer la sécurité selon les bonnes pratiques de l'OWASP. J'ai enfin créé les pages, les composants et les fonctions nécessaires pour interagir avec le serveur.",
+                "imageProcessus": "/img/project/theatre-processus-2.webp",
+                "imageAltProcessus": "Une capture d'écran du template de la première composant de la page d'accueil"
+            }
+        ]
+    }
+]

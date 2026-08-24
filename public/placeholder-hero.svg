@@ -1,0 +1,32 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fond avec gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e293b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0f172a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="400" fill="url(#bgGradient)"/>
+  
+  <!-- Cercle de base pour la tête -->
+  <circle cx="200" cy="120" r="50" fill="#e2e8f0"/>
+  
+  <!-- Épaules et corps -->
+  <rect x="150" y="170" width="100" height="120" rx="20" fill="#3b82f6"/>
+  
+  <!-- Détails du visage -->
+  <circle cx="185" cy="110" r="6" fill="#1e293b"/>
+  <circle cx="215" cy="110" r="6" fill="#1e293b"/>
+  
+  <!-- Sourire -->
+  <path d="M 185 130 Q 200 140 215 130" stroke="#1e293b" stroke-width="2" fill="none" stroke-linecap="round"/>
+  
+  <!-- Texte -->
+  <text x="200" y="320" font-size="20" font-weight="bold" text-anchor="middle" fill="#60a5fa">
+    Votre Photo
+  </text>
+  <text x="200" y="350" font-size="14" text-anchor="middle" fill="#94a3b8">
+    Remplacez cette image
+  </text>
+</svg>
