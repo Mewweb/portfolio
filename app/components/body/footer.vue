@@ -11,7 +11,7 @@
         </template>
         <UFooterColumns :columns="columns" :ui="{label:'text-md',link:'text-white transition duration-300 hover:opacity-50'}" class="text-white" />
         <template #right>
-            <div class="flex items-center gap-1">
+            <div class="flex justify-end w-full md:items-center gap-1">
                 <UButton to="https://www.linkedin.com/in/mewen-rai-369385230/" target="_blank" color="neutral" variant="ghost" aria-label="LinkedIn">
                     <LinkedinIcon class="text-xl" />
                 </UButton>

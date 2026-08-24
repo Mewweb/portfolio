@@ -1,5 +1,5 @@
 <template>
-    <article class="relative pl-10 sm:flex sm:items-center sm:gap-8 sm:pl-0">
+    <article class="relative  sm:pl-10 sm:flex sm:items-center sm:gap-8 sm:pl-0">
             <div class="rounded-lg border-2 border-slate-700/80 bg-slate-950/80 w-full p-6 shadow-xl transition duration-300 hover:-translate-y-1 hover:border-cyan-400/60 hover:shadow-cyan-950/30">
                 <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
                     <span class="rounded-full bg-blue-500/15 px-3 py-1 text-sm font-medium text-blue-300">{{item.period}}</span>
